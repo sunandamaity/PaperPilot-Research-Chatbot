@@ -1,0 +1,14 @@
+streamlit>=1.36
+pypdf
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langchain-openai
+openai
+pandas
+numpy
+torch
